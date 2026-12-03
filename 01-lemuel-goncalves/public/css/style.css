@@ -1,0 +1,112 @@
+/* REDELIMPA.COM - identidade visual
+   Azul-petróleo (segurança), verde (internet "limpa"), laranja (alerta/denúncia). */
+:root {
+    --rl-petroleo: #0a2540;
+    --rl-azul: #14416e;
+    --rl-verde: #1b9a6c;
+    --rl-verde-claro: #e3f5ed;
+    --rl-alerta: #e4572e;
+    --rl-fundo: #f3f6f9;
+    --rl-texto: #1c2b39;
+    --bs-link-color: var(--rl-azul);
+    --bs-link-hover-color: var(--rl-petroleo);
+}
+
+body { background: var(--rl-fundo); color: var(--rl-texto); }
+h1, h2, h3, h4, h5, .navbar-brand { font-family: 'Sora', system-ui, sans-serif; letter-spacing: -0.01em; }
+:focus-visible { outline: 3px solid var(--rl-verde); outline-offset: 2px; }
+
+/* ---------- Navbar ---------- */
+.navbar-rl { background: var(--rl-petroleo); }
+.navbar-rl .navbar-brand { font-weight: 700; color: #fff; }
+.navbar-rl .navbar-brand .marca-limpa { color: #5fe0b0; }
+.navbar-rl .nav-link { color: rgba(255, 255, 255, .8); }
+.navbar-rl .nav-link:hover, .navbar-rl .nav-link.active { color: #fff; }
+.btn-denuncia { background: var(--rl-alerta); border-color: var(--rl-alerta); color: #fff; font-weight: 600; }
+.btn-denuncia:hover { background: #c94622; border-color: #c94622; color: #fff; }
+
+/* ---------- Botões ---------- */
+.btn-rl { background: var(--rl-verde); border-color: var(--rl-verde); color: #fff; font-weight: 600; }
+.btn-rl:hover { background: #158058; border-color: #158058; color: #fff; }
+.btn-outline-rl { border-color: var(--rl-azul); color: var(--rl-azul); }
+.btn-outline-rl:hover { background: var(--rl-azul); color: #fff; }
+
+/* ---------- Hero ---------- */
+.hero {
+    background: linear-gradient(135deg, var(--rl-petroleo) 0%, var(--rl-azul) 100%);
+    color: #fff;
+    padding: 4.5rem 0;
+}
+.hero h1 { font-weight: 700; font-size: clamp(2rem, 4.5vw, 3.2rem); max-width: 18ch; }
+.hero p.lead { color: rgba(255, 255, 255, .85); max-width: 52ch; }
+.hero-escudo {
+    font-size: clamp(7rem, 18vw, 12rem);
+    color: #5fe0b0;
+    opacity: .9;
+    line-height: 1;
+}
+
+/* ---------- Seções ---------- */
+.secao { padding: 3rem 0; }
+.secao-titulo { font-weight: 700; margin-bottom: .25rem; }
+.secao-subtitulo { color: #5b6b7a; margin-bottom: 1.5rem; }
+.faixa-clara { background: #fff; border-top: 1px solid #e3e9ef; border-bottom: 1px solid #e3e9ef; }
+
+/* ---------- Cards de notícia ---------- */
+.card-noticia { border: 1px solid #e3e9ef; border-radius: .75rem; overflow: hidden; }
+.card-noticia .capa { height: 170px; width: 100%; object-fit: cover; }
+.capa-placeholder {
+    display: flex; align-items: center; justify-content: center;
+    background: linear-gradient(135deg, var(--rl-azul), var(--rl-petroleo));
+    color: #5fe0b0; font-size: 3.5rem;
+}
+.card-noticia .card-title a { color: var(--rl-petroleo); text-decoration: none; }
+.card-noticia .card-title a:hover { text-decoration: underline; }
+.badge-categoria { background: var(--rl-verde-claro); color: #0f6a49; font-weight: 600; text-decoration: none; }
+.badge-categoria:hover { background: #cdeedd; color: #0b573c; }
+
+/* ---------- Categorias ---------- */
+.pilula-categoria {
+    display: inline-flex; align-items: center; gap: .4rem;
+    padding: .4rem .9rem; border-radius: 2rem; background: #fff;
+    border: 1px solid #d5dee7; color: var(--rl-azul); text-decoration: none; font-weight: 500;
+}
+.pilula-categoria:hover, .pilula-categoria.ativa { background: var(--rl-azul); border-color: var(--rl-azul); color: #fff; }
+
+/* ---------- Dicas e canais ---------- */
+.dica { border-left: 4px solid var(--rl-verde); background: #fff; padding: 1rem 1.25rem; border-radius: .5rem; height: 100%; }
+.dica i { color: var(--rl-verde); font-size: 1.5rem; }
+.canal { background: #fff; border: 1px solid #e3e9ef; border-top: 4px solid var(--rl-alerta); border-radius: .75rem; padding: 1.25rem; height: 100%; }
+.canal i { color: var(--rl-alerta); font-size: 1.6rem; }
+
+/* ---------- Artigo ---------- */
+.artigo { max-width: 72ch; }
+.artigo-texto { font-size: 1.1rem; line-height: 1.75; }
+.artigo-capa { width: 100%; max-height: 380px; object-fit: cover; border-radius: .75rem; }
+.caixa { background: #fff; border: 1px solid #e3e9ef; border-radius: .75rem; padding: 1.25rem; }
+
+/* ---------- Rodapé ---------- */
+.rodape { background: var(--rl-petroleo); color: rgba(255, 255, 255, .75); padding: 2.5rem 0 1.5rem; }
+.rodape a { color: #fff; }
+.rodape h2 { color: #fff; font-size: 1rem; }
+
+/* ---------- Páginas informativas ---------- */
+.pagina-info { max-width: 78ch; }
+.pagina-info h2 { font-size: 1.4rem; margin-top: 2rem; }
+
+/* ---------- Área administrativa ---------- */
+.admin-sidebar { background: var(--rl-petroleo); min-height: 100vh; }
+.admin-sidebar .nav-link { color: rgba(255, 255, 255, .8); border-radius: .5rem; }
+.admin-sidebar .nav-link:hover { background: rgba(255, 255, 255, .08); color: #fff; }
+.admin-sidebar .nav-link.active { background: var(--rl-verde); color: #fff; }
+.indicador { background: #fff; border: 1px solid #e3e9ef; border-radius: .75rem; padding: 1.1rem 1.25rem; }
+.indicador .numero { font-family: 'Sora', sans-serif; font-size: 2rem; font-weight: 700; color: var(--rl-petroleo); line-height: 1.1; }
+.indicador i { font-size: 1.6rem; color: var(--rl-verde); }
+.tabela-admin { background: #fff; border-radius: .75rem; overflow: hidden; border: 1px solid #e3e9ef; }
+.texto-quebra { white-space: pre-line; }
+
+@media (max-width: 767.98px) {
+    .admin-sidebar { min-height: auto; }
+    .hero { padding: 3rem 0; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
